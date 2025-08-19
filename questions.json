@@ -1,0 +1,231 @@
+{
+  "heading": "CODING-DECODING",
+  "topics": [
+    {
+      "heading": "CODING-DECODING",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "If 'A' = 2, 'B' = 4, 'C' = 6, etc., what is the sum of the letters in the word 'BLOOD'?",
+          "options": [
+            { "text": "95" },
+            { "text": "72" },
+            { "text": "96" },
+            { "text": "60" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 2,
+          "question": "In a code, 'WHITE' is written as @$9%6 and BREAD as '-16&#'. How is 'WHEAT' written?",
+          "options": [
+            { "text": "@$6&%" },
+            { "text": "%6&@%" },
+            { "text": "69@&%" },
+            { "text": "@%&69" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 3,
+          "question": "In a certain code, if 'PHONE' is written as OGNMD. How is MOBILE written in that code?",
+          "options": [
+            { "text": "KHBDEM" },
+            { "text": "LNAHKD" },
+            { "text": "MKLKHLJ" },
+            { "text": "DHRVLAN" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 4,
+          "question": "If 'WHITE' is called 'BLACK', 'BLACK' is called 'YELLOW', and so on, what is the color of your teeth?",
+          "options": [
+            { "text": "GREEN" },
+            { "text": "YELLOW" },
+            { "text": "BLACK" },
+            { "text": "WHITE" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 5,
+          "question": "In a certain code, ANEMONE is written as ENOMENA. How is MISCHIEVOUS written in that code?",
+          "options": [
+            { "text": "UCHIEVAIKM" },
+            { "text": "UUVEISCHM" },
+            { "text": "MISCHVIOSE" },
+            { "text": "SUOVEIHCSIM" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 6,
+          "question": "In a certain code, if 'PENCIL' = 59, then what will 'BAG' equal to?",
+          "options": [
+            { "text": "60" },
+            { "text": "15" },
+            { "text": "18" },
+            { "text": "10" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 7,
+          "question": "In a certain code, 123 means HOW ARE YOU and 968 means I AM TIRED. What is the code for YOU ARE TIRED?",
+          "options": [
+            { "text": "328" },
+            { "text": "382" },
+            { "text": "389" },
+            { "text": "832" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 8,
+          "question": "In a certain code, 'KI TA SA' means 'IT IS RAINING'. What is the code for 'IS'?",
+          "options": [
+            { "text": "KI" },
+            { "text": "TA" },
+            { "text": "SA" },
+            { "text": "RE" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 9,
+          "question": "If APPLE is YNNJC in some code language, how will the word BANANA be written in this code?",
+          "options": [
+            { "text": "ZYKALI" },
+            { "text": "ZYLYLY" },
+            { "text": "YZLOZN" },
+            { "text": "TNAZYA" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 10,
+          "question": "If NAUSEOUS= ANSUOESU, then COLONY = ?",
+          "options": [
+            { "text": "OCOLYN" },
+            { "text": "CONLYO" },
+            { "text": "YNCOLC" },
+            { "text": "OOKNYC" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 11,
+          "question": "If ENGLISH = VMTORHS, then MATH = ?",
+          "options": [
+            { "text": "XZAN" },
+            { "text": "NZGS" },
+            { "text": "XZNG" },
+            { "text": "ZBNS" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 12,
+          "question": "In a certain code 'COMPUTER' is written as 'CMOUPETR'. How is 'LAPTOP' written in that code?",
+          "options": [
+            { "text": "LPTOPA" },
+            { "text": "LPAOTP" },
+            { "text": "OTPLAP" },
+            { "text": "POLATP" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 13,
+          "question": "In certain code 'MONDAY' is written as 'YNOADM'. Then how would 'SUNDAY' be written in that code?",
+          "options": [
+            { "text": "SNDUAY" },
+            { "text": "SUNYAD" },
+            { "text": "YNUADS" },
+            { "text": "ADSYNU" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 14,
+          "question": "In a certain code 'LOCK' is written as 'PSGO'. How is 'KEY' written in that code?",
+          "options": [
+            { "text": "OIM" },
+            { "text": "OIC" },
+            { "text": "YCA" },
+            { "text": "VKC" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 15,
+          "question": "If NOTEBOOK is written as ONUDCNPJ, how is PENCIL written?",
+          "options": [
+            { "text": "QDOBJK" },
+            { "text": "JEJWKS" },
+            { "text": "POWMS" },
+            { "text": "HEBAIN" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 16,
+          "question": "In a certain language 'HORSE' is written as 'JMTQG'. How is 'COW' written in that language?",
+          "options": [
+            { "text": "HNR" },
+            { "text": "MNA" },
+            { "text": "FXB" },
+            { "text": "EMY" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 17,
+          "question": "If MUSHROOM is the same as SPPNNVTI, what is SWEET POTATO?",
+          "options": [
+            { "text": "QPUBUPTXFFU" },
+            { "text": "UWNDOLSHWIN" },
+            { "text": "ANIWBWIKMWI" },
+            { "text": "MNOWBSIWKO" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 18,
+          "question": "If PILLOW = QKOOQX, what is MATTRESS?",
+          "options": [
+            { "text": "NIVWTYMG" },
+            { "text": "HEIPNDEYI" },
+            { "text": "NCWXVHUT" },
+            { "text": "INSHJWPJ" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 19,
+          "question": "In a code language, '245' means 'BREAD AND BUTTER', '589' means 'EAT THIS BREAD' and '831' means 'EAT YOUR FOOD', then what is the code for 'THIS'?",
+          "options": [
+            { "text": "5" },
+            { "text": "8" },
+            { "text": "9" },
+            { "text": "1" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 20,
+          "question": "In certain code 'BALL' is written as 'KKZA'. How is 'BAT' written in that code?",
+          "options": [
+            { "text": "SZA" },
+            { "text": "GBE" },
+            { "text": "AMH" },
+            { "text": "ALF" }
+          ],
+          "answer": 0
+        }
+      ]
+      
+    }
+  ]
+}
